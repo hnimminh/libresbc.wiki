@@ -24,18 +24,16 @@ PID + OriginPrivacy[screen+name] → PAI + Privacy[none]
 PID + OriginPrivacy[screen+name+number] → PAI + Privacy[id]
 
 OP:screen,name,number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
-OP:name,number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=no;privacy=full
-OP:name → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=no;privacy=name
-OP:number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=no;privacy=full
-OP:screen → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=yes;privacy=off
+OP:name,number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=no;privacy=full
+OP:name → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=no;privacy=name
+OP:number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=no;privacy=full
+OP:screen → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=off
 
-P:name → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=yes;privacy=name
-P:number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=yes;privacy=full
-P:no → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=yes;privacy=off
+P:name → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=name
+P:number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
+P:no → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=off
 P:full → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
-P:yes → Remote-Party-ID: "Donald Trump" <sip:6533123456789@188.166.185.82>;party=calling;screen=yes;privacy=full
-
-
+P:yes → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
 
 
 
