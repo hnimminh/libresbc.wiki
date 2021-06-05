@@ -8,7 +8,8 @@ caller id number type apply following these order:
 * PAI = PID + OriginPrivacy[id]
 * RPID = RPID, RPID + Privacy
 
-`PID + Privacy[no] → PAI + Privacy[none]
+```shell
+PID + Privacy[no] → PAI + Privacy[none]
 PID + Privacy[no] + OriginPrivacy[number] → PAI + Privacy[id]
 PID + Privacy[yes] → PAI + Privacy[id]
 PID + Privacy[number] → PAI + Privacy[id]
@@ -32,5 +33,6 @@ P:name → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=callin
 P:number → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
 P:no → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=off
 P:full → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
-P:yes → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full`
+P:yes → Remote-Party-ID: "Donald Trump" <sip:6533123456789@HOTS>;party=calling;screen=yes;privacy=full
+```
 
