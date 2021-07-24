@@ -24,7 +24,7 @@ LibreSBC provided a powerful built-in routing engine which allows to selects an 
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">Glycolysis</td>
+      <td rowspan="2"> Glycolysis</td>
       <td colspan="2">2 ATP</td>
     </tr>
     <tr>
