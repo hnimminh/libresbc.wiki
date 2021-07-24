@@ -2,7 +2,7 @@
 * [[Configuration]]
   * [[SIP Profile]]
   * [[Interconnection]]
-    * [[Access Layer]]
+    * [[Access Service]]
     * [[Inbound]]
     * [[Outbound]]
     * [[Gateway]]
