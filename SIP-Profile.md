@@ -5,10 +5,16 @@ A *SIP Profile/Interface* is an application layer interface logically residing o
 ## Setting
 Consider any setting that you want to add, following is the configuration parameters:
 
-| param        | type               | description                     |
-| :---         |:---                |                            ---: |
+| parameter    | type               | description                     |
+| :---         |:---                |:---                             |
 | name         | `string` `required`| the name of profile (unique)    |
 | desc         | `string` `optional`| description                     |
 
+
+
+```diff
+-red
++green
+```
 
 _(continue..)_
