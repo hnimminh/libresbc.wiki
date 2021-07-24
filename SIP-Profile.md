@@ -5,26 +5,14 @@ A **SIP Profile/Interface** is an application layer interface logically residing
 ## Setting
 Consider any setting that you want to add, following is the configuration parameters:
 
-| parameter    | type               | description                     |
+| Parameter    | Category           | Description                     |
 | :---         |:---                |:---                             |
 | name         | `string` `required`| the name of profile (unique)    |
 | desc         | `string` `optional`| description                     |
 
-[ss]()
 
-```diff
--red
-+green
-```
-|||||||||
-|--|--|--|--|--|--|--|--|
-|♜| |♝|♛|♚|♝|♞|♜|
-| |♟|♟|♟| |♟|♟|♟|
-|♟| |♞| | | | | |
-| |♗| | |♟| | | |
-| | | | |♙| | | |
-| | | | | |♘| | |
-|♙|♙|♙|♙| |♙|♙|♙|
-|♖|♘|♗|♕|♔| | |♖|
+<img src="https://img.shields.io/badge/string-required-green?style=flat-square">
 
-_(continue..)_
+
+
+*continue..*
