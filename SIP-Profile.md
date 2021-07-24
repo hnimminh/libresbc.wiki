@@ -10,11 +10,21 @@ Consider any setting that you want to add, following is the configuration parame
 | name         | `string` `required`| the name of profile (unique)    |
 | desc         | `string` `optional`| description                     |
 
-
+[ss]()
 
 ```diff
 -red
 +green
 ```
+|||||||||
+|--|--|--|--|--|--|--|--|
+|♜| |♝|♛|♚|♝|♞|♜|
+| |♟|♟|♟| |♟|♟|♟|
+|♟| |♞| | | | | |
+| |♗| | |♟| | | |
+| | | | |♙| | | |
+| | | | | |♘| | |
+|♙|♙|♙|♙| |♙|♙|♙|
+|♖|♘|♗|♕|♔| | |♖|
 
 _(continue..)_
