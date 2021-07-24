@@ -16,7 +16,7 @@ SBCs allow different parts of a network to communicate and share data with each 
 * **Media Process** This includes supporting the calls, data and fax interworking and media transcoding. Media encryption, Ringtone, Announcement. Media transcoding is where the SBC translates between different codecs. Essentially, codecs convert voice and video signals for digital transmission. The SBC can translate these through transcoding, resulting in better sound quality and reducing network bandwidths. This in turn results in a better call experience for your colleagues and clients.
 
 ## Architecture
-<p align="center"> <img width="800" src="https://user-images.githubusercontent.com/58973699/121683376-7c80bd00-cae7-11eb-8161-c03022f9bf6d.png"></p>
+<p align="center"> <img width="800" src="https://user-images.githubusercontent.com/58973699/126864923-f77931f0-406a-47e7-b346-17956919341f.png"></p>
 
 
 ## Frequent Asked Questions
