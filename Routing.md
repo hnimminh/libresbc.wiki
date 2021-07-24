@@ -7,7 +7,7 @@ LibreSBC provided a powerful built-in routing engine which allows to selects an 
 * Jumping routing plan
 * Diversity routing criteria with engine variable
 * Various Matching type: Longest matching prefix, Exactly match, Comparing 
-* Load Distribution: Fail-over, Load Balancing, Revert Fail-over
+* Load Distribution: Fail-over, Load Balancing, Percentage Load
 * Flexible by Manipulate/Translation
  
 ## Routing Table
