@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Installation]]
 * [[Configuration]]
   * [[SIP Profile]]
   * [[Interconnection]]
