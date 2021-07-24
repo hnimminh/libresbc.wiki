@@ -11,6 +11,12 @@ LibreSBC provided a powerful built-in routing engine which allows to selects an 
 * Flexible by Manipulate/Translation
  
 ## Routing Table
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+
 * name
 * action
 * variable
