@@ -1,4 +1,4 @@
-<img src="https://img.shields.io/badge/STATUS-DONE-GREEN?style=flat-square">
+<img src="https://img.shields.io/badge/STATUS-DONE-blue?style=flat-square">
 
 ## Overview
 LibreSBC provided a powerful built-in routing engine which allows to selects an destination entities (outbound interconnection) for an inbound call based on one/multiple session criteria/variable. The Routing Engine can serve for most of use case in real life include:
@@ -13,7 +13,7 @@ LibreSBC provided a powerful built-in routing engine which allows to selects an 
  
 
 ## Routing Table
-🧭 API `/libreapi/routing/table`
+<img src="https://img.shields.io/badge/API-/libreapi/routing/table-BLUE?style=for-the-badge&logo=Safari">
 
 Routing table is key element of data for routing engine, It define the fundamental schema of routing. It must be assigned to an inbound interconnection to take effect and can be reuse many time if needed. These following parameters can be declare in routing table: 
 
@@ -26,7 +26,7 @@ routes     |`map` | Route Map Object. Applicable only action is `route`.
 
 
 ## Routing Record
-🧭 API `/libreapi/routing/record`
+<img src="https://img.shields.io/badge/API-/libreapi/routing/record-BLUE?style=for-the-badge&logo=Safari">
 
 Routing Record is unit element of data for routing engine, It define the way how engine examine the rule to select the next destination. Routing record has various matching type, and action as well as value to support engine select property next-hop. These following parameters can be declare in routing record:
 
@@ -63,9 +63,9 @@ And here is requirement:
 2. Outbound call from Core-Component to Japan (+81) will use Orange and Docomo load balancing
 3. The rest of Outbound call from Core-Component will use VNPT.
 
-Solution:
+### Solution:
 
-* routing table
+**routing table**
 ```json
 {
   "name": "default",
@@ -77,7 +77,7 @@ Solution:
 }
 ```
 
-* routing record
+**routing record**
 ```json
 {
     "table": "default",
