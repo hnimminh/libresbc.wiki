@@ -1,3 +1,1 @@
-
-***
-<p align="center"><i>Make with ❤️ in Saigon 🇻🇳<i/></p>
+<p align="right"><i>Make with ❤️ in Saigon 🇻🇳<i/></p>
