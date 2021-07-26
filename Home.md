@@ -21,9 +21,46 @@ SBCs allow different parts of a network to communicate and share data with each 
 <p align="center"> <img width="800" src="https://user-images.githubusercontent.com/58973699/126864923-f77931f0-406a-47e7-b346-17956919341f.png"></p>
 
 ## Frequent Asked Questions
-1. What is different between SBC and SIP Proxy?
+1. What is different between SBC and SIP Proxy and Firewall?
+> * Proxy handle SIP signalling only
+> * SBC handle SIP signalling and Media as well
+> * Firewall handle the network function on for layer 2-4 only
+> 
+> Below is table of function comparison
+> Function | Firewall | Proxy | SBC
+> :--- | :---: | :---: | :---:
+> Layer 2-4 Packet Filtering | ✅ | ✅ | ✅
+> Route/NAT | ✅ | ✅ | ✅
+> Prevent DSS/DDOS attach | ✅ | ✅ | ✅
+> SIP Header Manipulation /Interoperability |  | ✅ | ✅
+> SIP Routing |  | ✅ | ✅
+> Toll Fraud Protection |  | ✅ | ✅
+> Topology Hiding |  |  | ✅
+> Media Transcoding/Transcyption |  |  | ✅
+> QoS Measurement & Reporting |  |  | ✅
+
 2. How does LibreSBC detect and defend attack?
-3. How does LibreSBC limit call traffic?
+
+> Here is some techniques, LibreSBC use to protect system:
+> * Built-in IP Firewall
+> * IP white/black list
+> * Brute-force attack prevention
+> * Rate Limit: Concurrent call, Call per Second
+> * Authentication
+
+3. **How does LibreSBC limit call traffic?**
+
+> LibreSBC implement these algorithm to control traffic:
+> * Token Bucket for call rate limit
+> * Leaky Bucket for traffic shaping
+> * Concurrent call limit
+
 4. What is Topology Hiding? Why we need it?
+> SIP is complicated protocol with network information in header to control call flow, Naturally, It will record and expose network topology in message. Topology Hiding help to strip/substitutes internal network information before send to outside world. Yay, That is security harden.
+
 5. Can I use LibreSBC to perform load balancing, fail-over?
+> Yes, LibreSBC can be act as an `load balancer`, `healthcheck`, `failover` for far-end entities
+
 6. Can I deploy LibreSBC on cloud and/or bare-metal server?
+> Absolutely Yes, LibreSBC can be deployed and work well on cloud, bare-metal server or containers. We have some deployment on Digital Ocean, VMware, Docker and AWS already.
+
