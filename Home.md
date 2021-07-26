@@ -40,7 +40,6 @@ SBCs allow different parts of a network to communicate and share data with each 
 > QoS Measurement & Reporting |  |  | ✅
 
 2. How does LibreSBC detect and defend attack?
-
 > Here is some techniques, LibreSBC use to protect system:
 > * Built-in IP Firewall
 > * IP white/black list
@@ -48,8 +47,7 @@ SBCs allow different parts of a network to communicate and share data with each 
 > * Rate Limit: Concurrent call, Call per Second
 > * Authentication
 
-3. **How does LibreSBC limit call traffic?**
-
+3. How does LibreSBC limit call traffic?
 > LibreSBC implement these algorithm to control traffic:
 > * Token Bucket for call rate limit
 > * Leaky Bucket for traffic shaping
