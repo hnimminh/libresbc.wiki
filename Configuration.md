@@ -14,24 +14,23 @@ Here is some question that might help you design you solution with LibreSBC.
   * Connect among network segment?
   * SBC function type: is this Access, Interconnection, Enterprise or combined?
 
-
 ## Agenda
 
-* **[[SIP Profile]]**: SIP Signalling and RTP Media Network
-* **[[Interconnection]]**
-  * **[[Access Service]]**: (under development)
-  * **[[Inbound]]**: Inbound Traffic Connection
-  * **[[Outbound]]**: Outbound Traffic Connection
-  * **[[Gateway]]**: Inbound Traffic Connection
-* **[[Class]]**: Service Class
-  * **[[Media]]**: Media Service include: Transcoding, Codec selection, media proxy ..
-  * **[[PreAnswer (Early Media)]]**: Ringtone, Announcement ..
-  * **[[Translation Rules]]**: Party Number translation: callerid number, callerid name, destination number
-  * **[[Capacity]]**: rate limit, concurrent call, call per second, traffic shaping
-  * **[[Manipulation]]**: SIP header normalize and manipulation. engine variable modify ..
+* [[SIP Profile]]: SIP Signalling and RTP Media Network
+* [[Interconnection]]
+  * [[Access Service]]: (not shown in graph since it's under development)
+  * [[Inbound]]: Inbound Traffic Connection
+  * [[Outbound]]: Outbound Traffic Connection
+  * [[Gateway]]: Inbound Traffic Connection
+* [[Class]]: Service Class
+  * [[Media]]: Media Service include: Transcoding, Codec selection, media proxy ..
+  * [[PreAnswer (Early Media)]]: Ringtone, Announcement ..
+  * [[Translation Rules]]: Party Number translation: callerid number, callerid name, destination number
+  * [[Capacity]]: rate limit, concurrent call, call per second, traffic shaping
+  * [[Manipulation]]: SIP header normalize and manipulation. engine variable modify ..
   * [[Base]]
-  * **[[Access Control]]**: Network define function
-  * **[[Network Alias]]**: Network Address declareation
-  * **Clustering**: Cluster Configuration ..
-* **[[Routing]]**
+  * [[Access Control]]: Network define function
+  * [[Network Alias]]: Network Address declaration
+  * [[Cluster]]: Cluster Configuration ..
+* [[Routing]]
  
