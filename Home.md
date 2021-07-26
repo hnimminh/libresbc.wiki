@@ -20,5 +20,10 @@ SBCs allow different parts of a network to communicate and share data with each 
 ## Architecture
 <p align="center"> <img width="800" src="https://user-images.githubusercontent.com/58973699/126864923-f77931f0-406a-47e7-b346-17956919341f.png"></p>
 
-
 ## Frequent Asked Questions
+1. What is different between SBC and SIP Proxy?
+2. How does LibreSBC detect and defend attack?
+3. How does LibreSBC limit call traffic?
+4. What is Topology Hiding? Why we need it?
+5. Can I use LibreSBC to perform load balancing, fail-over?
+6. Can I deploy LibreSBC on cloud and/or bare-metal server?
