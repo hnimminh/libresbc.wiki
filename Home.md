@@ -63,3 +63,20 @@ SBCs allow different parts of a network to communicate and share data with each 
 6. Can I deploy LibreSBC on cloud and/or bare-metal server?
 > Absolutely Yes, LibreSBC can be deployed and work well on cloud, bare-metal server or containers. We have some deployment on Digital Ocean, VMware, Docker and AWS already.
 
+7. What is performance of LibreSBC?
+> In reality performance typically depend on 2 main factors which are SIP Signaling and RTP Media, These typically translate into calls per second (cps) and concurrent calls respectively. Additionally, the performance also impact by database usage (connections, propagation delay..) with configuration query, cache, etc and of course machine resources (Memory, CPU, Bandwidth, Read/Write IO..). 
+>
+> There's an informal load test has been done on standalone server,
+> * System Under Test
+>   * OS: Debian 4.19.132-1 x86_64 (10.6)
+>   * CPU: Intel(R) Xeon(R) CPU X5670 @ 2.93GHz
+>   * RAM: 8GB; SSD: 128GB
+> * Result:
+>   * 50 call per second, 1000 concurrent call
+>   * Used Memory: 1730M, CPU Load: 26%, Call Duration: 600 seconds
+> 
+> The performance can be increase by some way like increase machine resources or using LibreSBC clusters.
+
+
+
+
