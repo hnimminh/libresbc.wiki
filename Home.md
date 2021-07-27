@@ -58,7 +58,7 @@ SBCs allow different parts of a network to communicate and share data with each 
 > SIP is complicated protocol with network information in header to control call flow, Naturally, It will record and expose network topology in message. Topology Hiding help to strip/substitutes internal network information before send to outside world. Yay, That is security harden.
 
 5. Can I use LibreSBC to perform load balancing, fail-over?
-> Yes, LibreSBC can be act as an `load balancer`, `healthcheck`, `failover` for far-end entities
+> Yes, LibreSBC can be act as an `load balancer`, `healthcheck` - *select healthy server* , `failover` - *go to secondary if primary down* for far-end entities
 
 6. Can I deploy LibreSBC on cloud and/or bare-metal server?
 > Absolutely Yes, LibreSBC can be deployed and work well on cloud, bare-metal server or containers. We have some deployment on Digital Ocean, VMware, Docker and AWS already.
