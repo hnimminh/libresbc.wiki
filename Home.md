@@ -1,3 +1,4 @@
+<img src="https://img.shields.io/badge/STATUS-DONE-blue?style=flat-square"><br/><br/>
 <p align="center"> <img width="296px" src="https://user-images.githubusercontent.com/58973699/126869145-9c15755b-426b-40dd-a478-56b28c98f6e9.png" alt=""></p>
 
 ## Introduction
