@@ -49,8 +49,8 @@ SBCs allow different parts of a network to communicate and share data with each 
 
 3. How does LibreSBC limit call traffic?
 > LibreSBC implement these algorithm to control traffic:
-> * Token Bucket for call rate limit
-> * Leaky Bucket for traffic shaping
+> * Call rate limit (cps)
+> * Constant rate traffic shaping
 > * Concurrent call limit
 
 4. What is Topology Hiding? Why we need it?
