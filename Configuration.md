@@ -33,4 +33,11 @@ Here is some question that might help you design you solution with LibreSBC.
   * [[Network Alias]]: Network Address declaration
   * [[Cluster]]: Cluster Configuration ..
 * [[Routing]]
+
+## Rest API
+Once LibreSBC had been installed successfully, you can access to online Rest API via:
+
+`https://<your-libresbc-ip>:8443/apidocs`
+
+<br/>
  
