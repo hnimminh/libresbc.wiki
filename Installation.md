@@ -20,7 +20,5 @@ There are multiple methods to install LibreSBC, choose the best one you familiar
 
 ### Docker
 
-### Template Image 
-*(specific for cloud infra)*
 
 
