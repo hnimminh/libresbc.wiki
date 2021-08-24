@@ -17,6 +17,7 @@
     * [[Access Control]]
     * [[Network Alias]]
   * [[Routing]]
+  * [[Security]]
   * [[Cluster]]
 * [[Architecture|Home#architecture]]
 * [[FAQ|Home#frequent-asked-questions]]
