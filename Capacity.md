@@ -11,6 +11,6 @@ The Capacity class define limit of how much traffic can pass, include
 Parameter  | Category           | Description                     
 :---       |:---                |:---                             
 name       |`string` `required` | The name class    
-desc       |`string`| 
+desc       |`string`| description for class
 cps        |`int` `required` | call per second 
 concurentcalls     |`int` `required` | concurrent call
