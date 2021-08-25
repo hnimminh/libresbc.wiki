@@ -2,7 +2,7 @@
 
 Since the LibreSBC was designed for distributed system, the network configuration for member have to map address and member nodeid to resolving.  
 
-## API Explain
+## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/base/netalias-BLUE?style=for-the-badge&logo=Safari">
 
 Parameter    | Category           | Description                     
