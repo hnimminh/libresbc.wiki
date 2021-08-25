@@ -7,7 +7,7 @@
     * [[Inbound]]
     * [[Outbound]]
     * [[Gateway]]
-  * Class
+  * [[Class]]
     * [[Media]]
     * [[PreAnswer (Early Media)]]
     * [[Translation Rules]]
