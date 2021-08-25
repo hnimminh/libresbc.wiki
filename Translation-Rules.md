@@ -2,7 +2,7 @@
 
 The translation rules replace a sub string of the input number if the number matches the match pattern. The regex [prce](https://en.wikipedia.org/wiki/Perl_Compatible_Regular_Expressions) engine is used to check for a match based on the match pattern.
 
-## API Explain
+## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/class/translation-BLUE?style=for-the-badge&logo=Safari">
  
 Parameter  | Category           | Description                     
