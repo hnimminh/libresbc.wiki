@@ -5,7 +5,7 @@ The Capacity class define limit of how much traffic can pass, include
 * **Concurrent call**, It is less a limit of SIP but rather the RTP media streaming. This can further be broken down to available bandwidth and the packets per second. The theoretical limit on concurrent calls through a gigabit Ethernet port would be around 10,500 calls without RTCP, assuming G.711 codec and the link-level overheads. Theory is great at all, but in reality the kernel networking layer will be your limiting factor due to the packets per second of the RTP media stream and other factors.
 
 
-## API Explain
+## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/class/capacity-BLUE?style=for-the-badge&logo=Safari">
  
 Parameter  | Category           | Description                     
