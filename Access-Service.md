@@ -5,17 +5,20 @@
 * Location Service
 * Authentication
 * Routing
+* Topology Hiding
 * Multi-Domain Policy
 * Antiflooding
 * Bruteforce Prevention
 * Microsoft Teams Direct Routing (underdeveopment)
 
 ## Setting
+
+## Access Service
 <img src="https://img.shields.io/badge/API-/libreapi/access/service-BLUE?style=for-the-badge&logo=Safari">
  
 Parameter  | Category           | Description                     
 :---       |:---                |:---                             
-name       |`string` `required` | The name class
+name       |`string` `required` | The name of access service
 desc       |`string`| description
 server_header|`string`|Server Header
 transports|`list`|list of binding transport protocol `udp` `tcp` `tls`
@@ -51,4 +54,26 @@ threshold|`int`|number of request threshold that will be banned
 bantime|`int`|firewall ban time in second
 
 
+### Access Domain Policy
+<img src="https://img.shields.io/badge/API-/libreapi/access/domainpolicy-BLUE?style=for-the-badge&logo=Safari">
 
+Parameter  | Category           | Description                     
+:---       |:---                |:---                             
+domain     |`string` `required` | The sip domain
+srcsocket  |`map`| listen socket of sip between proxy and b2bua
+dstsocket  |`map`| forward socket of sip between proxy and b2bua
+
+**srcsocket/dstsocket Map**
+
+Parameter  | Category           | Description                     
+:---       |:---                |:---                             
+ip     |`string` `required` | ip address
+
+### Access User Directory
+<img src="https://img.shields.io/badge/API-/libreapi/access/directory/user-BLUE?style=for-the-badge&logo=Safari">
+
+Parameter  | Category           | Description                     
+:---       |:---                |:---                             
+domain     |`string` `required` | The sip domain
+id  |`map`| user identifier
+secret  |`map`| password of digest auth for inbound
