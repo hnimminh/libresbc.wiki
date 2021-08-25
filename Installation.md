@@ -43,17 +43,19 @@ sbcs:
       nodeid: <unique-nodeid>
 ```
 * ansible_host: ip address of libresbc that ansible machine can ssh to
-* nodeid: must be unique name, best practice is using Greek/Japan/Roma God's name or Planet .. as long as they unique and relate to other. `nodeid` and `machine-name` can be same.
+* nodeid: must be unique name, best practice is using Greek/Japan/Roma God's name or whatever.. as long as they unique and related. `nodeid` and `machine-name` can be same.
 
 ### 5. Deployment
 ```bash
 ansible-playbook playbooks/deployment.yml -i inventories/production -l "<machine-name>" -t "platform,libre,nginx,firewall"
 ```
 
-*..and enjoy*
+*..and enjoy* 👏
 
 
 
-*Note: There is other method like bash script, docker are not recommended if you not familiar with LibreSBC.*
+## Note
+
+There is other method like bash script, docker are not recommended if you not familiar with LibreSBC.*
 
 
