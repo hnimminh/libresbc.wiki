@@ -2,7 +2,7 @@
 
 An access control (ACL) is a list of permissions/rules associated with an object where the list defines what network entities are allowed to access the object. By right you shouldn't need to visit here. ACL will be auto configuration whenever configuration change on interconnection or network change. If you need touch on ALC, seem like your network is designed improperly.
 
-## API Explain
+## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/base/acl-BLUE?style=for-the-badge&logo=Safari">
 
 Parameter    | Category           | Description                     
