@@ -8,7 +8,7 @@ The Media class define the behaviors of interconnection for media stream and rel
 * and others like: comfort noise or voice active detect, etc.
 
 
-## API Explain
+## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/class/media-BLUE?style=for-the-badge&logo=Safari">
  
 Parameter  | Category           | Description                     
