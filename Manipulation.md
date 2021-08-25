@@ -11,7 +11,7 @@ Basically, there are 3 main parts of one manipulation rule:
 * action: sequence of action will be process if condition is match
 * antiaction: sequence of action will be process if condition is not match
 
-## API Explain
+## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/class/manipulation-BLUE?style=for-the-badge&logo=Safari">
 
 Parameter  | Category           | Description                     
