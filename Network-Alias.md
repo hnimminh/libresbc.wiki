@@ -9,13 +9,13 @@ Parameter    | Category           | Description
 :---         |:---                |:---                             
 name         |`string` `required` | The name of profile (unique)    
 desc         |`string` | Description 
-addresses |`list` |map of address and node id.
+addresses |`list` |Map of address and node id.
 
 ### Addresses Map
 Parameter    | Category           | Description                     
 :---         |:---                |:---                             
 member       |`string` `required` |NodeID of member in cluster
-listen       |`string` `required`| <ipv4> the listen interface 
-advertise |`string` `required`|<ipv4> the advertising ip address
+listen       |`string` `required`| The listening ip address 
+advertise |`string` `required`| The advertising ip address
 
 
