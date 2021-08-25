@@ -28,10 +28,10 @@ Here is some question that might help you design you solution with LibreSBC.
   * [[Translation Rules]]: Party Number translation: callerid number, callerid name, destination number
   * [[Capacity]]: rate limit, concurrent call, call per second, traffic shaping
   * [[Manipulation]]: SIP header normalize and manipulation. engine variable modify ..
-  * [[Base]]
+* [[Base]]
   * [[Access Control]]: Network define function
   * [[Network Alias]]: Network Address declaration
-  * [[Cluster]]: Cluster Configuration ..
+* [[Cluster]]: Cluster Configuration ..
 * [[Routing]]
 
 ## Rest API
