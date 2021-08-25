@@ -16,7 +16,7 @@ Parameter  | Category           | Description
 name       |`string` `required` | The name class    
 desc       |`string`| description for class
 codecs     |`enum` `list` `required` | The ordered list of codecs for media offer. <br> `PCMA` `PCMU` `OPUS` `G729` `AMR` `AMR-WB` 
-codec_negotiation |`enum` | codec negotiation mode <br>`generous`: refer remote, `greedy`: refer local, `scrooge`: enforce local
+codec_negotiation |`enum` | codec negotiation mode <br>`generous`: refer remote,<br>`greedy`: refer local,<br>`scrooge`: enforce local
 media_mode |`enum`|media processing mode. <br>`transcode`: media will be process and transcoding if need. <br>`proxy`: media go through but not touch.<br>`bypass`: direct between endpoint, libresbc not involve to.
 dtmf_mode |`enum`| Dual-tone multi-frequency mode.<br>`rfc2833` `info` `none`
 cng|`bool`|comfort noise generate
