@@ -75,5 +75,5 @@ ip     |`string` `required` | ip address
 Parameter  | Category           | Description                     
 :---       |:---                |:---                             
 domain     |`string` `required` | The sip domain
-id  |`map`| user identifier
-secret  |`map`| password of digest auth for inbound
+id  |`string` `required`| user identifier
+secret  |`string` `required`| password of digest auth for inbound
