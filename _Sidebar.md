@@ -7,13 +7,13 @@
     * [[Inbound]]
     * [[Outbound]]
     * [[Gateway]]
-  * [[Class]]
+  * Class
     * [[Media]]
     * [[PreAnswer (Early Media)]]
     * [[Translation Rules]]
     * [[Capacity]]
     * [[Manipulation]]
-  * [[Base]]
+  * Base
     * [[Access Control]]
     * [[Network Alias]]
   * [[Routing]]
