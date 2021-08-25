@@ -25,5 +25,3 @@ rfc1918.auto	|RFC 1918 Space
 nat.auto	|RFC 1918, excluding your local LAN
 loopback.auto	|ACL for your loopback LAN
 localnet.auto	|ACL for your local LAN 
-
-
