@@ -1,7 +1,7 @@
 <img src="https://img.shields.io/badge/STATUS-DONE-blue?style=flat-square">
 
 The Media class define the behaviors of interconnection for media stream and related signalling, include:
-* Media Codec list: 
+* Media Codecs
 * Codec Negotiation Method
 * Media Mode
 * DTMF (Dual-tone multi-frequency signaling) 
@@ -13,7 +13,7 @@ The Media class define the behaviors of interconnection for media stream and rel
  
 Parameter  | Category           | Description                     
 :---       |:---                |:---                             
-name       |`string` `required` | The name class    
+name       |`string` `required` | The name class
 desc       |`string`| description for class
 codecs     |`enum` `list` `required` | The ordered list of codecs for media offer. <br> `PCMA` `PCMU` `OPUS` `G729` `AMR` `AMR-WB` 
 codec_negotiation |`enum` | codec negotiation mode <br>`generous`: refer remote,<br>`greedy`: refer local,<br>`scrooge`: enforce local
