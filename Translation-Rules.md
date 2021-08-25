@@ -45,3 +45,16 @@ $ |The end of the line. |firm$ |confirm |firming
     * 09012345678 → +849012345678
     * 12345678 → 12345678 (no change)
 
+
+* Singapore Number call Vietnam Number then, remove country of Singpore and append 84 prefix, for Vietnam Number just remove country code
+```json
+    "caller_number_pattern": "^+?65([0-9]{8})$",
+    "destination_number_pattern": "^+?84([0-9]+)$",
+    "caller_number_replacement": "84%{1}",
+    "destination_number_replacement": "%{}",
+    "caller_name": "_auto",
+```
+
+  * Translations:  
+    * 6531245678:+849012345678  → 8431245678:9012345678
+    * 8131245678 → +8431245678 (no change)
