@@ -53,8 +53,7 @@ ansible-playbook playbooks/deployment.yml -i inventories/production -l "<machine
 <br><br>
 *..and enjoy* 👏
 
-
-<br><br><br>
+<br><br>
 ## Note
 
 There is other method like bash script, docker are not recommended if you not familiar with LibreSBC.*
