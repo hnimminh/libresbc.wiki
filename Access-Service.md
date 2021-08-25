@@ -9,7 +9,7 @@
 * Multi-Domain Policy
 * Antiflooding
 * Bruteforce Prevention
-* Microsoft Teams Direct Routing (underdeveopment)
+* Microsoft Teams Direct Routing (*under-development*)
 
 ## Setting
 
