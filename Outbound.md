@@ -3,7 +3,7 @@
 ## Introduce
 * What is interconnection: [[Interconnection]]
 
-**Outbound Interconnection** indicate the policies in caller, media, interoperability, rate limiting, load balancing algorithm ..
+**Outbound Interconnection** indicate the policies in caller, media, interoperability, rate limiting, load balancing algorithm, etc for outbound direction
 
 ## Setting
 <img src="https://img.shields.io/badge/API-/libreapi/interconnection/outbound-BLUE?style=for-the-badge&logo=Safari">
@@ -27,4 +27,9 @@ cid_type|`enum`|callerid header mechanism: `rpid`, `pid`, `none`
 nodes|`list`|a set of node member that interconnection engage to
 enable|`bool`|enable/disable this interconnection
 
+**Gateway Map**
 
+Parameter    | Category           | Description                     
+:---         |:---                |:---                             
+name         |`string` `required` | gateway name    
+weight       |`int` `required`| weight value use for distribution 
