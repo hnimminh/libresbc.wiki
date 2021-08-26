@@ -1,6 +1,6 @@
 <img src="https://img.shields.io/badge/STATUS-DONE-blue?style=flat-square">
 
-There are multiple methods to install LibreSBC, but using Ansible is the best choice for convenient and minimize workload. If Ansible is new for you let spend a bit effort to learn it. If you already use Ansible then move forward.
+There are multiple methods to install LibreSBC, but using Ansible is the best choice for convenient and minimize workload. If Ansible is new for you let spend a bit effort to learn it. If you already used Ansible then go head.
 
 <p align="center"> <img width="800" src="https://user-images.githubusercontent.com/58973699/130829862-94ae80a8-f90d-426b-9d7c-efb9f5ec56f8.png"></p>
 
