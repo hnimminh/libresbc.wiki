@@ -6,7 +6,7 @@ There are multiple methods to install LibreSBC, but using Ansible is the best ch
 
 ## Requirements
 * LibreSBC Machine: Debian 10 buster.
-* Ansible Machine: MacOS/Linux with Ansible ( [Ansible installation guide](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html) )
+* Ansible Machine: MacOS/Linux with Ansible ( [Ansible Installation Guide](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html) )
 
 
 ## Get starts
@@ -42,8 +42,8 @@ sbcs:
       ansible_host: <libresbc-machine-ip>
       nodeid: <unique-nodeid>
 ```
-* ansible_host: ip address of libresbc that ansible machine can ssh to
-* nodeid: must be unique name, best practice is using Greek/Japan/Roma God's name or whatever.. as long as they unique and related. `nodeid` and `machine-name` can be same.
+* `ansible_host`: ip address of libresbc that ansible machine can ssh to
+* `nodeid`: must be unique name, best practice is using Greek/Japan/Roma God's name or whatever.. as long as they unique and related. `nodeid` and `machine-name` can be same.
 
 ### 5. Deployment
 ```bash
@@ -56,6 +56,6 @@ ansible-playbook playbooks/deployment.yml -i inventories/production -l "<machine
 <br><br>
 ## Note
 
-There is other method like bash script, docker are not recommended if you not familiar with LibreSBC.*
+* There is other method like bash script, docker are not recommended if you not familiar with LibreSBC.
 
 
