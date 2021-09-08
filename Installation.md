@@ -53,6 +53,9 @@ ansible-playbook playbooks/deployment.yml -i inventories/production -l "<machine
 <br><br>
 *..and enjoy* 👏
 
+## Troubleshooting
+*This will be collected from issue that encountered in community*
+
 <br><br>
 ## Note
 
