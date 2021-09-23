@@ -6,8 +6,9 @@ There are multiple methods to install LibreSBC, but using Ansible is the best ch
 
 ## Requirements
 * LibreSBC Machine: Debian 10 buster.
-* Ansible Machine: MacOS/Linux with Ansible ( [Ansible Installation Guide](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html) )
-
+* Ansible Machine: MacOS/Linux with Ansible ( [Ansible Installation Guide](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html))
+    * rsync is required on Ansible host.
+    * version of Ansible is not important (2.9.14 is used in the test)
 
 ## Get starts
 
