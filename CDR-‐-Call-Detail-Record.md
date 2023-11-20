@@ -23,6 +23,8 @@ caller_number            |Caller number
 destination_number       |Destination number
 start_time               |epochtime when call was started
 answer_time              |epochtime when call was answered
+progress_time            |epochtime when 180 Ringing was process
+progress_media_time      |epochtime when first media was process (it can be 183 early media or 200 OK)
 end_time                 |epochtime when call was hanged up
 duration                 |call duration in second, end_time - answer_time
 sip_network_ip           |IP address of interconnection via SIP protocol
@@ -40,3 +42,12 @@ hangup_cause             |Cause why call was released
 sip_resp_code            |SIP final response code, eg: sip:487
 disposition              |Who hangup the call
 status                   |alias of `sip_resp_code`
+
+
+How to measure call metric?
+
+* billable duration = `end_time` - `answer_time` (duration)
+* waiting time for answering = `answer_time` - `start_time`
+* waiting time for ringing = `progress_time` - `start_time` or `progress_media_time` - `start_time` (if progress_time=0)
+* if call answered: ringing_duration = `answer_time` - `progress_time` or `answer_time` - `progress_media_time` (if progress_time=0)
+* if call unanswered: ringing_duration = `end_time` - `progress_time` or `end_time` - `progress_media_time` (if progress_time=0)
