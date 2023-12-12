@@ -15,7 +15,7 @@ Parameter    | Category           | Description
 name         |`string` `required` | The name of gateway (unique)    
 desc         |`string` | Description 
 sipprofile |`string` `required`|a sip profile nameid that interconnection engage to
-distribution|`enum` `required`| The dispatcher algorithm to selects a destination from addresses set.<br>`weight_based` `round_robin` `hash_callid` `hash_src_ip` `hash_destination_number`
+distribution|`enum` `required`| The dispatcher algorithm to selects a destination from addresses set.<br><br>`weight_based`: distributes calls to gateways in a weighted round-robin fashion <br/>`round_robin`: like `weight_based` with fixed value of weight to all gateways as `1` <br/>   `hash_callid`: _reserved for future use_ <br/> `hash_src_ip`: _reserved for future use_ <br/> `hash_destination_number`: _reserved for future use_
 gateways|`list` `required`|gateway list used for this interconnection
 rtpaddrs|`string` |a set of IPv4 Network that use for RTP
 media_class|`string` `required`|nameid of media class
@@ -33,3 +33,5 @@ Parameter    | Category           | Description
 :---         |:---                |:---                             
 name         |`string` `required` | gateway name    
 weight       |`int` `required`| weight value use for distribution 
+
+
