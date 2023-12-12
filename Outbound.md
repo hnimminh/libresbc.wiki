@@ -32,6 +32,29 @@ enable|`bool`|enable/disable this interconnection
 Parameter    | Category           | Description                     
 :---         |:---                |:---                             
 name         |`string` `required` | gateway name    
-weight       |`int` `required`| weight value use for distribution 
+weight       |`int` `required`| weight value (1-100) use for distribution 
 
+---
+**`distribution` example**
+
+```json
+{
+  "distribution": "weight_based",
+  "gateways": [
+    {
+      "name": "gw1",
+      "weight": 8
+    },
+    {
+      "name": "gw2",
+      "weight": 1
+    },
+    {
+      "name": "gw3",
+      "weight": 1
+    }
+  ]
+}
+```
+For every 10 calls, 8 calls will be send to **gw1**, 1 call send to **gw2**, 1 call send to **gw3**
 
