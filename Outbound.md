@@ -22,8 +22,8 @@ media_class|`string` `required`|nameid of media class
 capacity_class|`list` `required`|list nameid of capacity class
 translation_classes|`list` `required`|list nameid of translation class
 manipulation_classes|`list` `required`|list nameid of manipulation class
-privacy|`list` `required`| privacy header, `auto` `none` `screen` `name` `number`
-cid_type|`enum`|callerid header mechanism: `rpid`, `pid`, `none`
+privacy|`list` `required`| Privacy Header <br>`auto`: pass the privacy header from inbound leg to outbound leg <br> `none`: remove the privacy header <br>`screen`: add screen tag to privacy header <br> `name`: request to hide name <br> `number` request to hide number <br> <br> more detail can refer [rfc3325](https://www.rfc-editor.org/rfc/rfc3325)
+cid_type|`enum`|caller-id in header: <br>`rpid`: Remote-Party-ID, <br>`pid`: P-Asserted-Identity , <br>`none`: From Header
 nodes|`list`|a set of node member that interconnection engage to
 enable|`bool`|enable/disable this interconnection
 
