@@ -61,8 +61,14 @@ ansible-playbook playbooks/deployment.yml -i inventories/production -l "<machine
 ```
 <br>
 
-#### Specify Debian version (`bullsyes` & `buster`)
-* when `debian_codename` is omitted `buster` will be used as default [22/08/2023]
+#### Specify version
+* Debian version by `debian_codename`
+  * `bookworm`
+  * `bullseye`
+  * `buster`
+  * when `debian_codename` is omitted `buster` will be used as default [22/08/2023]
+* FreeSWITCH version by `freeswitch_version` (default: `v1.10.6`")
+
 ```bash
 ansible-playbook playbooks/deployment.yml -i inventories/production -l "<machine-name>" -t "platform,libre,nginx,captagent" -e "debian_codename=bullseye"
 ```
